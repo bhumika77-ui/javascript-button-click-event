@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Using ID in Paragraph</title>
+</head>
+
+<body>
+
+<h1 id="heading-id">
+    This is the heading
+</h1>
+
+<p id="paragraph-id">
+    This is a paragraph with an ID.
+</p>
+
+<button id="button-id" type="button">Submit Button</button>
+
+<script>
+//const button = document.getElementById("button-id");
+let heading= document.getElementById("heading-id");
+let button = document.getElementById("button-id");
+
+button.addEventListener("click", function() {
+    button.innerText = "Button Clicked!";
+    button.style.color = "red";
+    button.disabled = true;
+    heading.style.color = "blue";
+});
+</script>
+
+</body>
+</html>
